@@ -58,17 +58,7 @@ SLAM(Simultaneous Localization and Mapping)은 자율주행 및 로봇 시스템
 - ROS2 Humble
 - Gazebo Simulator
 - TurtleBot3 Burger
-- LIO-SAM (LiDAR + IMU 기반 SLAM)
 
----
-
-### 🔹 Programming & Libraries
-
-- Python 3.8+
-- NumPy
-- Pandas
-- Scikit-learn
-- Matplotlib
 
 ---
 
@@ -92,15 +82,8 @@ SLAM(Simultaneous Localization and Mapping)은 자율주행 및 로봇 시스템
 ### 🔹 Development Tools
 
 - VS Code
-- Jupyter Notebook
 - Git / GitHub
 
----
-
-### 🔹 Optional (Performance & Logging)
-
-- Weights & Biases (실험 로그)
-- TensorBoard
 
 ---
 
@@ -136,8 +119,7 @@ pip install rosbag
 
 - **Simulator**: Gazebo (ROS2 Humble)
 - **Robot**: TurtleBot3 Burger
-- **SLAM Algorithm**: LIO-SAM
-
+- 
 ### 🔹 Environment Design
 
 #### 1. Corridor (복도 환경)
@@ -278,13 +260,6 @@ ATE_t = || p̂_t - p̂_ref ||
 - Sliding window 기반 데이터 생성
 - 모델 비교 실험 및 결과 분석
 
----
-
-## 🔥 Future Work
-
-- 실시간 SLAM Failure 경고 시스템 개발
-- TinyML 기반 경량화 모델 적용
-- 실제 자율주행 환경 적용 및 검증
 
 ---
 
@@ -294,7 +269,6 @@ ATE_t = || p̂_t - p̂_ref ||
 - PyTorch / Scikit-learn
 - ROS2 (Humble)
 - Gazebo
-- LIO-SAM
 
 ---
 
